@@ -1,0 +1,9 @@
+# Excel files
+*.xlsx
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
