@@ -1,0 +1,5 @@
+﻿ResourceGroupName,Location,Owner,Environment
+SahilK-DEV-rg,centralindia,Sahil,DEV
+SahilK-TEST-rg,centralindia,Sahil,TEST
+SahilK-PROD-rg,centralindia,Sahil,PROD
+SahilK-UAT-rg,centralindia,Sahil,UAT
